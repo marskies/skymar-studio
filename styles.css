@@ -1098,3 +1098,69 @@ html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) {
   .project-more, .project-more svg { transition: none; }
 }
+
+/* ════════════════════════════════════════
+   CASE STUDY: LINK TO THE LIVE SITE
+   A tinted pill so the client's live site is easy to spot.
+   .cs-wrap raises specificity above each case study's own link rules.
+   ════════════════════════════════════════ */
+.cs-wrap a.cs-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: -6px 0 0 -2px;
+  padding: 7px 14px 7px 15px;
+  border: 1px solid #a9c6d2;
+  border-radius: 100px;
+  background: linear-gradient(120deg, #f6efe6 0%, #e6f0f4 55%, #edf3e6 100%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 14px rgba(123, 163, 179, 0.18);
+  color: #1a1a1a;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.cs-wrap a.cs-live svg { flex-shrink: 0; color: #4a7180; transition: transform 0.2s; }
+.cs-wrap a.cs-live:hover {
+  border-color: #4a7180;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 6px 18px rgba(74, 113, 128, 0.24);
+  transform: translateY(-1px);
+}
+.cs-wrap a.cs-live:hover svg { transform: translate(2px, -2px); }
+
+/* Same treatment for "Visit the live site" at the bottom of a case study */
+.cs-wrap .cs-btn.cs-btn--live {
+  border: 1px solid #a9c6d2;
+  background: linear-gradient(120deg, #f6efe6 0%, #e6f0f4 55%, #edf3e6 100%);
+  color: #1a1a1a;
+}
+.cs-wrap .cs-btn.cs-btn--live svg { color: #4a7180; }
+.cs-wrap .cs-btn.cs-btn--live:hover {
+  border-color: #4a7180;
+  background: linear-gradient(120deg, #f2e7da 0%, #dceaf0 55%, #e5eedb 100%);
+}
+
+.cs-wrap a.cs-live:focus-visible,
+.cs-wrap .cs-btn.cs-btn--live:focus-visible {
+  outline: 3px solid #4a7180;
+  outline-offset: 3px;
+}
+
+/* Text for screen readers only */
+.cs-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-wrap a.cs-live,
+  .cs-wrap a.cs-live svg { transition: none; }
+  .cs-wrap a.cs-live:hover,
+  .cs-wrap a.cs-live:hover svg { transform: none; }
+}

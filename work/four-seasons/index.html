@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Four Seasons Insurance case study | Sky &amp; Mar Studio</title>
+  <meta name="description" content="A new website for an independent insurance agent in Cedar Springs, Michigan, built around him instead of a price, with Medicare tools that work out your dates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="canonical" href="https://skymar.studio/work/four-seasons/" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://skymar.studio/work/four-seasons/" />
+  <meta property="og:site_name" content="Sky &amp; Mar Studio" />
+  <meta property="og:title" content="Four Seasons Insurance | Sky &amp; Mar Studio case study" />
+  <meta property="og:description" content="A hometown insurance agent's website, rebuilt around him instead of a price, with Medicare tools that work out your dates and text anyone can make bigger." />
+  <meta property="og:image" content="https://skymar.studio/work/four-seasons/fs-og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Four Seasons Insurance homepage, designed by Sky &amp; Mar Studio." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Four Seasons Insurance | Sky &amp; Mar Studio case study" />
+  <meta name="twitter:description" content="A hometown insurance agent's website, rebuilt around him instead of a price, with Medicare tools that work out your dates and text anyone can make bigger." />
+  <meta name="twitter:image" content="https://skymar.studio/work/four-seasons/fs-og.jpg" />
+
+  <link rel="icon" href="/favicon.ico?v=3" sizes="32x32" />
+  <link rel="icon" href="/favicon-32.png?v=3" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="8bc906e3-94e6-432e-8a2b-bb68f681818d"></script>
+
+  <style>
+    /* ── Case study page. Scoped so nothing here can affect the homepage. ── */
+    .cs-wrap { max-width: 1400px; margin: 0 auto; padding: 0 72px; }
+    .cs-narrow { max-width: 720px; }
+
+    .cs-back {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 500; color: #6b6b6b;
+      padding: 40px 0 0; transition: color .2s;
+    }
+    .cs-back:hover { color: #1a1a1a; }
+    .cs-back svg { transition: transform .2s; }
+    .cs-back:hover svg { transform: translateX(-3px); }
+
+    .cs-eyebrow {
+      font-size: 11px; font-weight: 600; letter-spacing: 1.4px;
+      text-transform: uppercase; color: #999; margin-bottom: 16px;
+    }
+
+    .cs-title {
+      font-family: 'Outfit', sans-serif; font-weight: 700;
+      font-size: clamp(38px, calc((100vw - 208px) / 18), 58px);
+      line-height: 1.05; letter-spacing: -1.5px; margin-bottom: 20px;
+    }
+    .cs-standfirst {
+      font-size: 20px; line-height: 1.65; font-weight: 300; color: #555;
+      max-width: 640px;
+    }
+
+    .cs-head { padding: 34px 0 40px; }
+
+    /* Fact strip */
+    .cs-facts {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 1px; background: #f0f0f0;
+      border-top: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;
+      margin: 44px 0 0;
+    }
+    .cs-fact { background: #fff; padding: 22px 24px 24px; }
+    .cs-fact dt {
+      font-size: 10.5px; font-weight: 600; letter-spacing: 1.1px;
+      text-transform: uppercase; color: #999; margin-bottom: 8px;
+    }
+    .cs-fact dd { font-size: 15px; color: #1a1a1a; line-height: 1.5; font-weight: 400; }
+    .cs-fact dd a { border-bottom: 1px solid #d6d6d6; }
+    .cs-fact dd a:hover { border-bottom-color: #1a1a1a; }
+
+    /* Sections */
+    .cs-section { padding: 72px 0 0; }
+    .cs-h2 {
+      font-family: 'Outfit', sans-serif; font-size: 30px; font-weight: 600;
+      letter-spacing: -0.6px; line-height: 1.2; margin-bottom: 18px;
+    }
+    .cs-body p {
+      font-size: 17px; line-height: 1.8; color: #555; font-weight: 300;
+      margin-bottom: 18px;
+    }
+    .cs-body p strong { font-weight: 500; color: #1a1a1a; }
+    .cs-body p:last-child { margin-bottom: 0; }
+
+    /* Pull statement */
+    .cs-pull {
+      margin: 56px 0 0; padding: 44px 56px;
+      background: #fafafa; border: 1px solid #f0f0f0; border-radius: 16px;
+    }
+    .cs-pull p {
+      font-family: 'Outfit', sans-serif; font-size: 27px; font-weight: 500;
+      line-height: 1.35; letter-spacing: -0.5px; color: #1a1a1a;
+    }
+    .cs-pull .cs-pull-note {
+      font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 300;
+      color: #888; line-height: 1.7; margin-top: 16px; letter-spacing: 0;
+    }
+
+    /* Decision cards */
+    .cs-decisions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 34px; }
+    .cs-decision {
+      border: 1px solid #f0f0f0; border-radius: 14px; padding: 28px 30px 30px;
+      background: #fff;
+    }
+    .cs-decision .cs-accent {
+      width: 34px; height: 3px; border-radius: 2px; margin-bottom: 18px;
+      background: linear-gradient(90deg, #C4A882, #7BA3B3, #9BB87A);
+    }
+    .cs-decision h3 {
+      font-family: 'Outfit', sans-serif; font-size: 17.5px; font-weight: 600;
+      line-height: 1.35; margin-bottom: 10px; letter-spacing: -0.2px;
+    }
+    .cs-decision p { font-size: 15px; line-height: 1.7; color: #666; font-weight: 300; }
+
+    /* Figures */
+    .cs-figure { margin-top: 40px; max-width: 760px; }
+    .cs-shot {
+      border: 1px solid #ececec; border-radius: 12px; overflow: hidden;
+      background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.03), 0 12px 32px rgba(0,0,0,.05);
+    }
+    .cs-shot img { width: 100%; height: auto; }
+    .cs-caption {
+      font-size: 13.5px; line-height: 1.65; color: #8a8a8a; font-weight: 300;
+      margin-top: 14px; max-width: 640px;
+    }
+
+    .cs-split { display: grid; grid-template-columns: 1.5fr 0.8fr; gap: 30px; align-items: start; margin-top: 40px; max-width: 880px; }
+    .cs-phone { max-width: 240px; margin: 0 auto; }
+    .cs-phone .cs-shot { border-radius: 22px; }
+
+    /* Timeline */
+    .cs-timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 34px; }
+    .cs-step { border-top: 2px solid #1a1a1a; padding-top: 16px; }
+    .cs-step .cs-when {
+      font-family: 'Outfit', sans-serif; font-size: 20px; font-weight: 600;
+      letter-spacing: -0.3px; margin-bottom: 6px;
+    }
+    .cs-step p { font-size: 14.5px; line-height: 1.65; color: #666; font-weight: 300; }
+
+    /* Stack */
+    .cs-stack { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .cs-chip {
+      font-size: 12.5px; font-weight: 500; color: #555;
+      padding: 7px 15px; border-radius: 100px; background: #f6f6f6;
+    }
+
+    .cs-stack-label { font-size: 13px; color: #8a8a8a; font-weight: 300; margin-top: 30px; }
+    .cs-stack { margin-top: 12px; }
+
+    .cs-track { margin-top: 30px; }
+
+    /* Wide SVG diagrams are unreadable once scaled onto a phone, so below 900px
+       they are replaced by real HTML at real text sizes. */
+    .cs-mobdiag, .cs-vtime { display: none; }
+
+    .cs-mobdiag .md-row {
+      border-left: 3px solid #e6e3de; padding: 2px 0 2px 16px; margin-bottom: 18px;
+    }
+    .cs-mobdiag b {
+      display: block; font-family: 'Outfit', sans-serif; font-size: 16px;
+      font-weight: 600; color: #1a1a1a; margin-bottom: 3px;
+    }
+    .cs-mobdiag i {
+      font-style: normal; font-size: 14px; color: #7a7a7a; font-weight: 300;
+    }
+    .cs-mobdiag .md-all {
+      border-left: 3px solid #7BA3B3; background: #f2f7f9;
+      border-radius: 0 10px 10px 0; padding: 16px 18px; margin-top: 22px;
+    }
+    .cs-mobdiag .md-all b { color: #2e5d6d; }
+    .cs-mobdiag .md-all i { color: #5c8494; font-size: 14.5px; line-height: 1.55; }
+
+    .cs-vtime { list-style: none; margin: 8px 0 0; padding: 0; }
+    .cs-vtime li {
+      position: relative; padding: 0 0 22px 24px;
+      border-left: 2px solid #e6e3de;
+    }
+    .cs-vtime li:last-child { border-left-color: transparent; padding-bottom: 0; }
+    .cs-vtime li::before {
+      content: ''; position: absolute; left: -7px; top: 4px;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: #1a1a1a; box-shadow: 0 0 0 3px #fff;
+    }
+    .cs-vtime li:nth-child(2)::before { background: #7BA3B3; }
+    .cs-vtime b {
+      display: block; font-family: 'Outfit', sans-serif; font-size: 18px;
+      font-weight: 600; margin-bottom: 4px;
+    }
+    .cs-vtime i { font-style: normal; font-size: 14px; color: #6b6b6b; font-weight: 300; line-height: 1.6; }
+
+    @media (max-width: 980px) {
+      .cs-diagram svg.cs-svg-wide { display: none; }
+      .cs-mobdiag, .cs-vtime { display: block; }
+      .cs-diagram { margin-top: 30px; }
+    }
+
+
+    /* Explanatory diagram */
+    .cs-diagram { margin-top: 44px; max-width: 880px; }
+    .cs-diagram svg { width: 100%; height: auto; display: block; color: #1a1a1a; }
+
+    /* Annotated figure: screenshot with pins + numbered notes beside it */
+    .cs-annotated {
+      display: grid; grid-template-columns: minmax(0,1fr) 300px;
+      gap: 36px; align-items: start; margin-top: 40px; max-width: 1020px;
+    }
+    .cs-annotated .cs-shot { position: relative; }
+    .cs-pin {
+      position: absolute; transform: translate(-50%,-50%);
+      width: 27px; height: 27px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Outfit', sans-serif; font-size: 13px; font-weight: 700;
+      color: #fff; background: #1a1a1a; letter-spacing: 0;
+      box-shadow: 0 0 0 3px rgba(255,255,255,.95), 0 2px 7px rgba(0,0,0,.3);
+    }
+    .cs-notes { list-style: none; margin: 0; padding: 0; }
+    .cs-notes li { display: flex; gap: 13px; padding-bottom: 22px; }
+    .cs-notes li:last-child { padding-bottom: 0; }
+    .cs-note-n {
+      flex: 0 0 23px; height: 23px; border-radius: 50%; margin-top: 1px;
+      background: #1a1a1a; color: #fff;
+      font-family: 'Outfit', sans-serif; font-size: 12px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .cs-notes b {
+      display: block; font-family: 'Outfit', sans-serif; font-size: 14.5px;
+      font-weight: 600; color: #1a1a1a; margin-bottom: 5px; line-height: 1.3;
+    }
+    .cs-notes i {
+      font-style: normal; font-size: 13.5px; line-height: 1.6;
+      color: #6b6b6b; font-weight: 300;
+    }
+
+    /* Tinted panel behind the decision cards */
+    .cs-panel {
+      background: linear-gradient(180deg, #fbfaf8 0%, #fdfdfc 100%);
+      border: 1px solid #f1eee9; border-radius: 20px;
+      padding: 40px 40px 44px; margin-top: 34px;
+    }
+    .cs-panel .cs-decisions { margin-top: 0; }
+    .cs-panel .cs-decision { border-color: #efece7; }
+
+    /* Closing CTA */
+    .cs-cta {
+      margin: 80px 0 0; padding: 60px 56px 64px; text-align: center;
+      border-top: 1px solid #f0f0f0;
+    }
+    .cs-cta h2 {
+      font-family: 'Outfit', sans-serif; font-size: 32px; font-weight: 700;
+      letter-spacing: -0.8px; margin-bottom: 14px;
+    }
+    .cs-cta p { font-size: 17px; color: #555; font-weight: 300; line-height: 1.7; margin-bottom: 30px; }
+    .cs-btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .cs-btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 14px 30px; border-radius: 100px; font-size: 14px; font-weight: 600;
+      background: #1a1a1a; color: #fff; transition: all .2s;
+    }
+    .cs-btn:hover { background: #333; transform: translateY(-1px); }
+    .cs-btn svg { transition: transform .2s; }
+    .cs-btn:hover svg { transform: translateX(3px); }
+    .cs-btn--ghost { background: #fff; color: #1a1a1a; border: 1px solid #e0e0e0; }
+    .cs-btn--ghost:hover { background: #fafafa; border-color: #c8c8c8; }
+
+    @media (max-width: 900px) {
+      .cs-wrap { padding: 0 40px; }
+      .cs-facts { grid-template-columns: repeat(2, 1fr); }
+      .cs-decisions { grid-template-columns: 1fr; }
+      .cs-annotated { grid-template-columns: 1fr; gap: 26px; }
+      .cs-panel { padding: 28px 22px 32px; }
+      .cs-split { grid-template-columns: 1fr; }
+      .cs-timeline { grid-template-columns: 1fr; gap: 24px; }
+      .cs-pull { padding: 36px 34px; }
+      .cs-pull p { font-size: 23px; }
+      .cs-section { padding: 56px 0 0; }
+      .cs-cta { padding: 52px 0 56px; }
+    }
+    @media (max-width: 580px) {
+      .cs-wrap { padding: 0 24px; }
+      .cs-facts { grid-template-columns: 1fr; }
+      .cs-pin { width: 22px; height: 22px; font-size: 11px; }
+      .cs-standfirst { font-size: 18px; }
+      .cs-h2 { font-size: 25px; }
+      .cs-pull { padding: 30px 26px; }
+      .cs-pull p { font-size: 20px; }
+      .cs-cta h2 { font-size: 26px; }
+      .cs-btn-row { flex-direction: column; }
+      .cs-btn { justify-content: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cs-back svg, .cs-btn, .cs-btn svg { transition: none; }
+    }
+
+    /* ── Four Seasons additions ── */
+
+    /* Before and after, as a real table so it stays readable at any width */
+    .cs-compare-wrap { margin-top: 38px; max-width: 980px; container-type: inline-size; }
+    .cs-compare { width: 100%; border-collapse: separate; border-spacing: 0; }
+    .cs-compare caption {
+      caption-side: top; text-align: left; padding: 0 0 14px;
+      font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; color: #8a8a8a;
+    }
+    .cs-compare th, .cs-compare td {
+      text-align: left; vertical-align: top; padding: 16px 18px;
+      border-bottom: 1px solid #f0f0f0; font-size: 15px; line-height: 1.6;
+    }
+    .cs-compare thead th {
+      font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase;
+      color: #767676; padding-top: 12px; padding-bottom: 12px; border-bottom: 1px solid #e8e8e8;
+    }
+    .cs-compare thead th.now { color: #2e5d6d; background: #eaf3f6; border-radius: 12px 12px 0 0; }
+    .cs-compare tbody th {
+      width: 22%; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 15px; color: #1a1a1a;
+    }
+    .cs-compare td.was { width: 34%; color: #6b6b6b; font-weight: 300; }
+    .cs-compare td.now { color: #1a1a1a; background: #f3f8fa; font-weight: 400; }
+    .cs-compare tbody tr:last-child td.now { border-radius: 0 0 12px 12px; }
+    .cs-compare tbody tr:last-child th, .cs-compare tbody tr:last-child td { border-bottom: 0; }
+
+    @container (width < 640px) {
+      .cs-compare, .cs-compare thead, .cs-compare tbody, .cs-compare tr,
+      .cs-compare th, .cs-compare td { display: block; width: auto; }
+      .cs-compare thead { display: none; }
+      .cs-compare caption { display: block; }
+      /* Match the desktop selectors so these widths actually win when stacked */
+      .cs-compare tbody th, .cs-compare td.was, .cs-compare td.now { width: auto; }
+      .cs-compare tbody tr {
+        border: 1px solid #eeeeee; border-radius: 14px; overflow: hidden; margin-bottom: 14px;
+      }
+      .cs-compare tbody th { background: #fafafa; padding: 13px 16px; border-bottom: 1px solid #f0f0f0; }
+      .cs-compare td { padding: 12px 16px 14px; border-bottom: 0; }
+      .cs-compare tbody tr:last-child td.now { border-radius: 0; }
+      .cs-compare td::before {
+        display: block; margin-bottom: 3px;
+        font-size: 13px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase;
+      }
+      .cs-compare td.was::before { content: "Before"; color: #767676; }
+      .cs-compare td.now::before { content: "After"; color: #2e5d6d; }
+    }
+
+    /* Readability: the settings panel beside the same phone screen at two text sizes */
+    .cs-read {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px;
+      align-items: start; margin-top: 44px; max-width: 860px;
+    }
+    .cs-read figure { margin: 0; }
+    .cs-read .cs-shot { border-radius: 18px; }
+    .cs-read-label {
+      margin-top: 12px; text-align: center;
+      font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 600; color: #1a1a1a;
+    }
+    .cs-read-caption { max-width: 640px; }
+
+    /* Who owns what */
+    .cs-own {
+      list-style: none; margin: 34px 0 0; padding: 0;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 980px;
+    }
+    .cs-own li { border: 1px solid #efece7; border-radius: 14px; padding: 22px 22px 24px; background: #fff; }
+    .cs-own-what { font-family: 'Outfit', sans-serif; font-size: 16.5px; font-weight: 600; color: #1a1a1a; margin-bottom: 6px; }
+    .cs-own-where { font-size: 14.5px; line-height: 1.6; color: #666; font-weight: 300; }
+    .cs-own-badge {
+      display: inline-flex; align-items: center; gap: 7px; margin-top: 16px;
+      padding: 6px 12px 6px 10px; border-radius: 100px;
+      font-size: 13px; font-weight: 600; color: #3f5a2a; background: #eef4e7;
+    }
+    .cs-own-note { margin-top: 20px; max-width: 640px; font-size: 15px; line-height: 1.7; color: #666; font-weight: 300; }
+
+    @media (max-width: 900px) {
+      .cs-own { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 700px) {
+      .cs-read { grid-template-columns: 1fr 1fr; gap: 18px; }
+      .cs-read figure:first-child { grid-column: 1 / -1; justify-self: center; width: min(100%, 300px); }
+    }
+
+  </style>
+</head>
+<body id="top">
+
+  <!-- Header -->
+  <header class="site-header">
+    <a href="/" class="logo">
+      <img src="/Sky%26Mar-logo-1-transp.png" alt="Sky &amp; Mar Studio" class="logo-img" />
+    </a>
+    <nav class="site-nav">
+      <a href="/#work" class="nav-link">Work</a>
+      <a href="/#about" class="nav-link">About</a>
+      <a href="/#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cs-wrap">
+      <a href="/#work" class="cs-back" data-umami-event="cs-back">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+        All work
+      </a>
+
+      <!-- Title -->
+      <div class="cs-head">
+        <p class="cs-eyebrow">Case study</p>
+        <h1 class="cs-title">Four Seasons Insurance</h1>
+        <p class="cs-standfirst">
+          A website for a hometown insurance agent, rebuilt around him instead of a price.
+        </p>
+      </div>
+
+      <!-- Facts -->
+      <dl class="cs-facts">
+        <div class="cs-fact">
+          <dt>Client</dt>
+          <dd>Four Seasons Insurance, Cedar Springs, MI</dd>
+        </div>
+        <div class="cs-fact">
+          <dt>Scope</dt>
+          <dd>Four-page website, written, designed and built</dd>
+        </div>
+        <div class="cs-fact">
+          <dt>Launched</dt>
+          <dd>November 2026</dd>
+        </div>
+        <div class="cs-fact">
+          <dt>Live at</dt>
+          <dd><a class="cs-live" href="https://www.fourseasonsagency.com/" target="_blank" rel="noopener" data-umami-event="cs-live-site">fourseasonsagency.com <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="cs-sr"> (opens in a new tab)</span></a></dd>
+        </div>
+      </dl>
+
+      <!-- The problem -->
+      <section class="cs-section" aria-labelledby="problem-h">
+        <div class="cs-narrow">
+          <h2 class="cs-h2" id="problem-h">The problem</h2>
+          <div class="cs-body">
+            <p>
+              Chris Conflitti runs an independent insurance agency on Main Street in Cedar Springs,
+              Michigan, a town of about 3,600 people. He handles home, auto, business and life
+              insurance, and helps people choose Medicare plans.
+            </p>
+            <p>
+              His old website was a template from the company that makes his agency software, and
+              it read like one. Here is what changed.
+            </p>
+          </div>
+        </div>
+
+        <div class="cs-compare-wrap">
+          <table class="cs-compare">
+            <caption>The old site and the new one</caption>
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col" class="was">Before</th>
+                <th scope="col" class="now">After</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">The first thing you read</th>
+                <td class="was">&ldquo;The easy way to save money on insurance&rdquo;</td>
+                <td class="now">&ldquo;One local agency for your home, auto, business, and Medicare,&rdquo; next to Chris&rsquo;s photo</td>
+              </tr>
+              <tr>
+                <th scope="row">Getting a quote</th>
+                <td class="was">An online quote tool that had stopped working</td>
+                <td class="now">A short form on every page that goes straight to his inbox, and his number one tap away</td>
+              </tr>
+              <tr>
+                <th scope="row">Medicare</th>
+                <td class="was">A long page of text</td>
+                <td class="now">Three tools that work out your sign-up dates, the cost of waiting, and whether your plan still fits</td>
+              </tr>
+              <tr>
+                <th scope="row">Reading it</th>
+                <td class="was">Whatever size the template set</td>
+                <td class="now">Bigger text, dark mode and high contrast, one button away on every page</td>
+              </tr>
+              <tr>
+                <th scope="row">What Google could read</th>
+                <td class="was">A page title, and not much else</td>
+                <td class="now">Every page says what it covers and that it&rsquo;s in Cedar Springs, MI</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cs-pull">
+          <p>The old site led with savings. The new one leads with Chris.</p>
+          <p class="cs-pull-note">
+            A national website can always undercut a local agent on price. It can&rsquo;t be him. So
+            every page makes the next step reaching him: a short form, or a phone call.
+          </p>
+        </div>
+      </section>
+
+      <!-- Decisions -->
+      <section class="cs-section" aria-labelledby="decisions-h">
+        <div class="cs-narrow">
+          <h2 class="cs-h2" id="decisions-h">Four decisions, and why</h2>
+          <div class="cs-body">
+            <p>Every choice answers one question: why call Chris instead of clicking a national website?</p>
+          </div>
+        </div>
+
+        <div class="cs-panel">
+        <div class="cs-decisions">
+          <div class="cs-decision">
+            <div class="cs-accent"></div>
+            <h3>Lead with the person, not the price</h3>
+            <p>
+              The template opened by promising to save money, the one fight a local agent can&rsquo;t
+              win. The new homepage opens with who Chris is, where his office is, and his own photo.
+            </p>
+          </div>
+          <div class="cs-decision">
+            <div class="cs-accent"></div>
+            <h3>Bigger text is one button away</h3>
+            <p>
+              A Medicare page gets read by people turning 65, often on a phone. Every page has a
+              settings button for three text sizes, dark mode, high contrast, underlined links and a
+              reading guide. Choices stay on the reader&rsquo;s own device.
+            </p>
+          </div>
+          <div class="cs-decision">
+            <div class="cs-accent"></div>
+            <h3>Medicare, worked out for you</h3>
+            <p>
+              Missing a Medicare deadline can mean a penalty that lasts for life, and the mail
+              doesn&rsquo;t explain the dates. Pick where you are, enter a birth month and year, and the
+              page shows your actual sign-up window. The figures are the official ones, updated the
+              day they&rsquo;re published.
+            </p>
+          </div>
+          <div class="cs-decision">
+            <div class="cs-accent"></div>
+            <h3>Everything is in his name</h3>
+            <p>
+              A website shouldn&rsquo;t depend on the person who built it. His web address, the site
+              itself and his quote requests all live in accounts he controls. I&rsquo;m added to help
+              with updates, and he can remove me any time.
+            </p>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- What's on the site -->
+      <section class="cs-section" aria-labelledby="site-h">
+        <div class="cs-narrow">
+          <h2 class="cs-h2" id="site-h">What&rsquo;s on the site</h2>
+          <div class="cs-body">
+            <p>
+              Four pages: home, insurance, Medicare, and about and contact. Every page ends in a
+              short quote form or a phone call, and the Insurance page has a final expense calculator
+              that ends with a button to ask Chris about a policy.
+            </p>
+          </div>
+        </div>
+
+        <figure class="cs-annotated">
+          <div>
+            <div class="cs-shot">
+              <img src="fs-home.jpg" width="1400" height="875" loading="lazy" decoding="async"
+                   alt="The Four Seasons homepage on a laptop: a dark top bar with the office address, phone number and an Accessibility settings button; the header with the logo, page links and a Request a quote button; the headline One local agency for your home, auto, business, and Medicare; buttons to request a quote or call; and a photo of Chris Conflitti." />
+              <span class="cs-pin" style="left:74%;   top:9.9%"  aria-hidden="true">1</span>
+              <span class="cs-pin" style="left:10.5%; top:29.1%" aria-hidden="true">2</span>
+              <span class="cs-pin" style="left:10.5%; top:77.5%" aria-hidden="true">3</span>
+              <span class="cs-pin" style="left:58.8%; top:34.9%" aria-hidden="true">4</span>
+            </div>
+            <figcaption class="cs-caption">The homepage, on a laptop.</figcaption>
+          </div>
+          <ol class="cs-notes">
+            <li><span class="cs-note-n">1</span><div>
+              <b>On every page</b>
+              <i>His phone number, a quote button, and the settings that make the text bigger.</i>
+            </div></li>
+            <li><span class="cs-note-n">2</span><div>
+              <b>Who, where and what</b>
+              <i>One local agency, on Main Street, for home, auto, business and Medicare.</i>
+            </div></li>
+            <li><span class="cs-note-n">3</span><div>
+              <b>Two ways to start</b>
+              <i>A short quote form, or a call. Nobody has to hunt for either.</i>
+            </div></li>
+            <li><span class="cs-note-n">4</span><div>
+              <b>A real person</b>
+              <i>His own photo, not a stock image. People buy insurance from someone they can picture.</i>
+            </div></li>
+          </ol>
+        </figure>
+
+        <figure class="cs-annotated">
+          <div>
+            <div class="cs-shot">
+              <img src="fs-medicare.jpg" width="1400" height="1594" loading="lazy" decoding="async"
+                   alt="The Medicare page after choosing I am turning 65 and entering a birthday of March 1962. Three cards ask Where are you right now, a First, Then, Last list of steps follows, and the sign-up date finder shows the window opens December 1, 2026, coverage can start March 1, 2027, and the window closes June 30, 2027." />
+              <span class="cs-pin" style="left:2.4%; top:12.7%" aria-hidden="true">1</span>
+              <span class="cs-pin" style="left:2.4%; top:39.8%" aria-hidden="true">2</span>
+              <span class="cs-pin" style="left:2.4%; top:57.1%" aria-hidden="true">3</span>
+              <span class="cs-pin" style="left:2.4%; top:73.6%" aria-hidden="true">4</span>
+            </div>
+            <figcaption class="cs-caption">The Medicare page, after someone picks &ldquo;I am turning 65&rdquo; and enters a birthday.</figcaption>
+          </div>
+          <ol class="cs-notes">
+            <li><span class="cs-note-n">1</span><div>
+              <b>Three starting points</b>
+              <i>Turning 65, already on Medicare, or helping a parent. The rest of the page changes with the answer.</i>
+            </div></li>
+            <li><span class="cs-note-n">2</span><div>
+              <b>Steps, in order</b>
+              <i>What to do first, what comes next, and when to call Chris.</i>
+            </div></li>
+            <li><span class="cs-note-n">3</span><div>
+              <b>Two questions</b>
+              <i>Birth month and year. Nothing is sent anywhere. The page does the math on the spot.</i>
+            </div></li>
+            <li><span class="cs-note-n">4</span><div>
+              <b>Your actual dates</b>
+              <i>When the window opens, when coverage can start, and when the window closes.</i>
+            </div></li>
+          </ol>
+        </figure>
+
+        <div class="cs-read">
+          <figure>
+            <div class="cs-shot">
+              <img src="fs-a11y.jpg" width="620" height="1362" loading="lazy" decoding="async"
+                   alt="The Accessibility settings panel: text size in three steps, light or dark, normal or high contrast, and reading help options for a reading guide, a highlighted cursor, underlined links and reduced motion." />
+            </div>
+            <figcaption class="cs-read-label">The settings, on every page</figcaption>
+          </figure>
+          <figure>
+            <div class="cs-shot">
+              <img src="fs-phone.jpg" width="620" height="1342" loading="lazy" decoding="async"
+                   alt="The homepage on a phone at normal text size, with a Call Chris bar fixed to the bottom of the screen." />
+            </div>
+            <figcaption class="cs-read-label">Normal text</figcaption>
+          </figure>
+          <figure>
+            <div class="cs-shot">
+              <img src="fs-phone-xl.jpg" width="620" height="1342" loading="lazy" decoding="async"
+                   alt="The same homepage on a phone at the largest text size. The headline and body text are much bigger, and the Call Chris bar has grown with them." />
+            </div>
+            <figcaption class="cs-read-label">Largest text</figcaption>
+          </figure>
+        </div>
+        <p class="cs-caption cs-read-caption">The same homepage on a phone at normal and largest text. The call bar at the bottom grows with it.</p>
+      </section>
+
+      <!-- Schedule -->
+      <section class="cs-section" aria-labelledby="schedule-h">
+        <div class="cs-narrow">
+          <h2 class="cs-h2" id="schedule-h">The schedule</h2>
+        </div>
+        <figure class="cs-diagram cs-track">
+          <svg class="cs-svg-wide" viewBox="0 0 900 170" role="img" xmlns="http://www.w3.org/2000/svg"
+               aria-label="Timeline: agreement signed October 8. Full first draft in mid-October, ahead of the agreed date. 2027 Medicare figures added November 17, the day they came out. Running from Chris's own accounts on November 24.">
+            <line x1="46" y1="85" x2="854" y2="85" stroke="#7BA3B3" stroke-width="3" stroke-linecap="round"/>
+            <g fill="#1a1a1a" stroke="#fff" stroke-width="3">
+              <circle cx="46" cy="85" r="8"/><circle cx="149" cy="85" r="8"/><circle cx="734" cy="85" r="8"/><circle cx="854" cy="85" r="8"/>
+            </g>
+            <g font-family="Outfit, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">
+              <text x="46"  y="124" text-anchor="start">October 8</text>
+              <text x="149" y="38"  text-anchor="middle">Mid-October</text>
+              <text x="734" y="124" text-anchor="middle">November 17</text>
+              <text x="854" y="38"  text-anchor="end">November 24</text>
+            </g>
+            <g font-family="'DM Sans', sans-serif" font-size="13.5" fill="#6b6b6b">
+              <text x="46"  y="146" text-anchor="start">Agreement signed</text>
+              <text x="149" y="60"  text-anchor="middle">Full first draft, ahead of the agreed date</text>
+              <text x="734" y="146" text-anchor="middle">2027 Medicare figures, the day they came out</text>
+              <text x="854" y="60"  text-anchor="end">Running from his own accounts</text>
+            </g>
+          </svg>
+          <ol class="cs-vtime">
+            <li><b>October 8</b><i>Agreement signed.</i></li>
+            <li><b>Mid-October</b><i>Full first draft, ahead of the agreed date.</i></li>
+            <li><b>November 17</b><i>2027 Medicare figures added, the day they came out.</i></li>
+            <li><b>November 24</b><i>Running entirely from his own accounts.</i></li>
+          </ol>
+        </figure>
+      </section>
+
+      <!-- Ownership -->
+      <section class="cs-section" aria-labelledby="own-h">
+        <div class="cs-narrow">
+          <h2 class="cs-h2" id="own-h">Built so he owns it</h2>
+          <div class="cs-body">
+            <p>A website shouldn&rsquo;t depend on the person who built it. Everything this one needs lives in an account Chris controls.</p>
+          </div>
+        </div>
+        <ul class="cs-own">
+          <li>
+            <div class="cs-own-what">His web address</div>
+            <div class="cs-own-where">fourseasonsagency.com, registered to him.</div>
+            <span class="cs-own-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg> In Chris&rsquo;s account</span>
+          </li>
+          <li>
+            <div class="cs-own-what">The website itself</div>
+            <div class="cs-own-where">Hosted in his own account, not mine.</div>
+            <span class="cs-own-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg> In Chris&rsquo;s account</span>
+          </li>
+          <li>
+            <div class="cs-own-what">Every quote request</div>
+            <div class="cs-own-where">Sent through his own form account, straight to his inbox.</div>
+            <span class="cs-own-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg> In Chris&rsquo;s account</span>
+          </li>
+        </ul>
+        <p class="cs-own-note">I&rsquo;m added as a helper so I can make updates when he asks. He can remove me any time, and the site keeps running.</p>
+      </section>
+
+      <!-- CTA -->
+      <section class="cs-cta">
+        <h2>Does your website sound like you, or like a template?</h2>
+        <p>I build sites for local businesses that lead with the owner and keep everything in their name.</p>
+        <div class="cs-btn-row">
+          <a href="/#contact" class="cs-btn" data-umami-event="cs-cta-contact">
+            Start a project
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://www.fourseasonsagency.com/" target="_blank" rel="noopener" class="cs-btn cs-btn--live" data-umami-event="cs-visit-site">
+            Visit the live site
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span class="cs-sr"> (opens in a new tab)</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Sky &amp; Mar Studio LLC</span>
+    <div class="footer-links">
+      <a href="mailto:marina@skymar.studio" data-umami-event="email-footer">marina@skymar.studio</a>
+      <a href="https://linkedin.com/in/marinadiponio" target="_blank" rel="noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+</body>
+</html>
