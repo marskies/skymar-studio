@@ -1,0 +1,5 @@
+# Working files that must never be published on skymar.studio
+skymar-repo/
+
+# macOS folder metadata (lists file names when public)
+.DS_Store
